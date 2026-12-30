@@ -1,0 +1,20 @@
+/* Custom Styles for Online Crime Reporting System */
+.hero-section {
+    background: linear-gradient(135deg, #1a1f36 0%, #2c1e38 100%);
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.card {
+    border-radius: 0.5rem;
+}
+
+.table th {
+    font-size: 0.82rem;
+    letter-spacing: 0.03em;
+    color: #555;
+}
